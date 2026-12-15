@@ -1,9 +1,9 @@
 {
   "id": "amazon-ops",
   "name": "Amazon 运营官 · 渠道实例（Amazon Ops Agent）",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "updatedAt": "2026-12-15T12:00:00.000Z",
-  "description": "Amazon 运营官（美国 Amazon.com 渠道实例）——对齐 RetailTantra Advertise on Amazon 15 项服务清单（草稿 v0.1）",
+  "description": "Amazon 运营官（美国 Amazon.com 渠道实例）——对齐 RetailTantra Advertise on Amazon 15 项服务清单（完整运营 v1.0.0）",
   "entries": [
     {
       "id": "skill",
