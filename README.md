@@ -46,3 +46,8 @@ F 报表：销售与库存报表
 半自动（不注册/不进后台/不投放/不持凭据，后台操作写人工执行清单）；数据纪律（来源+核验日期+UNVERIFIED 显式）；口径（不宣称已上线、不承诺过审/流量/ACOS）；写边界仅工作区 markdown。
 
 **内部试用版 · 不对外分发；不签名（无需证书）**
+
+## 数据抓取（2026-12-15）
+
+- 链接清单：`data/links.amazon-com.csv`（candidate，需人工核实）
+- 抓取：`powershell -ExecutionPolicy Bypass -File scripts\fetch-links.ps1 -Keyword "xxx"` → `data\snapshots\<日期>\` + `status.csv`（公开页、低频、无登录、无凭据）

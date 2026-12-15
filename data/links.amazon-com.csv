@@ -1,0 +1,8 @@
+id,label,url,use,status,note
+amazon-home,Amazon 首页,https://www.amazon.com/,公共页,candidate,需人工核实（2026-12-15 生成）
+amazon-seller,Amazon 卖家开店/卖家中心,https://sell.amazon.com/,入驻/政策,candidate,需人工核实（2026-12-15 生成）
+amazon-pricing,Amazon 销售费用,https://sell.amazon.com/pricing,费用口径,candidate,需人工核实（2026-12-15 生成）
+amazon-brand-registry,Amazon Brand Registry,https://brandregistry.amazon.com/,品牌注册（需登录）,candidate,需人工核实（2026-12-15 生成）
+amazon-ads,Amazon Ads,https://advertising.amazon.com/,广告,candidate,需人工核实（2026-12-15 生成）
+amazon-search,Amazon 搜索（模板）,https://www.amazon.com/s?k={keyword},关键词/竞品/价格,candidate,需人工核实（2026-12-15 生成）
+amazon-help,Amazon 卖家帮助,https://sellercentral.amazon.com/help,规则/帮助（需登录）,candidate,需人工核实（2026-12-15 生成）
